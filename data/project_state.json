@@ -1,0 +1,226 @@
+{
+  "projects": [
+    {
+      "id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "name": "CampusConnect Launch Team",
+      "description": "An AI system that keeps student project teams aligned through long-term memory.",
+      "goal": "",
+      "due_date": "",
+      "status": "planning",
+      "color": "#4f6cf7",
+      "created_at": "2026-03-23T12:01:35.026514+00:00"
+    }
+  ],
+  "team_members": [
+    {
+      "id": "500d3ada-dbe4-4232-9a16-3810a612e659",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "name": "Aisha",
+      "email": "",
+      "role": "Product Lead",
+      "skills": "Roadmapping, user interviews, demo storytelling",
+      "capacity": "Weeknights",
+      "created_at": "2026-03-23T12:09:34.865445+00:00"
+    },
+    {
+      "id": "e093263f-ccad-4d08-8db1-f0c067c07735",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "name": "Aisha",
+      "email": "",
+      "role": "Product Lead",
+      "skills": "Roadmapping, user interviews, demo storytelling",
+      "capacity": "Weeknights",
+      "created_at": "2026-03-23T12:09:35.497892+00:00"
+    },
+    {
+      "id": "1fea507b-0ead-4793-b4b3-7d3cd3a8f6f7",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "name": "Rohan",
+      "email": "",
+      "role": "Backend Engineer",
+      "skills": "Python, APIs, data modeling",
+      "capacity": "Afternoons",
+      "created_at": "2026-03-23T12:09:36.933880+00:00"
+    },
+    {
+      "id": "99d2ac55-a0b7-4472-8d1e-fe3448692c30",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "name": "Rohan",
+      "email": "",
+      "role": "Backend Engineer",
+      "skills": "Python, APIs, data modeling",
+      "capacity": "Afternoons",
+      "created_at": "2026-03-23T12:09:37.562973+00:00"
+    },
+    {
+      "id": "6294a5ab-4d42-45d9-800d-e0d325139fe9",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "name": "Meera",
+      "email": "",
+      "role": "Frontend Engineer",
+      "skills": "UI polish, accessibility, rapid prototyping",
+      "capacity": "Evenings",
+      "created_at": "2026-03-23T12:09:38.985824+00:00"
+    },
+    {
+      "id": "89156c03-8655-4949-972c-67707ad778e4",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "name": "Meera",
+      "email": "",
+      "role": "Frontend Engineer",
+      "skills": "UI polish, accessibility, rapid prototyping",
+      "capacity": "Evenings",
+      "created_at": "2026-03-23T12:09:39.611331+00:00"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "9599cc06-987f-44cd-97f0-e098798c0f86",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Build project dashboard",
+      "description": "Show team roles, past decisions, and progress in one place.",
+      "assignee": "Meera",
+      "priority": "medium",
+      "status": "done",
+      "deadline": "2026-03-27",
+      "created_at": "2026-03-23T12:09:43.123733+00:00",
+      "completed_at": "2026-03-23T13:29:36.455739+00:00"
+    },
+    {
+      "id": "26a45163-13fa-4eba-9639-fcf3b76014b2",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Build project dashboard",
+      "description": "Show team roles, past decisions, and progress in one place.",
+      "assignee": "Meera",
+      "priority": "medium",
+      "status": "review",
+      "deadline": "2026-03-27",
+      "created_at": "2026-03-23T12:09:43.700865+00:00",
+      "completed_at": null
+    },
+    {
+      "id": "d5521f95-224e-4d3a-8c28-5efb129529f5",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Integrate Hindsight memory actions",
+      "description": "Retain every role, decision, and task event.",
+      "assignee": "Rohan",
+      "priority": "medium",
+      "status": "in-progress",
+      "deadline": "2026-03-26",
+      "created_at": "2026-03-23T12:09:45.187406+00:00",
+      "completed_at": null
+    },
+    {
+      "id": "7e25c919-ae3c-4d1e-8b29-7b85c9cdf834",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Integrate Hindsight memory actions",
+      "description": "Retain every role, decision, and task event.",
+      "assignee": "Rohan",
+      "priority": "medium",
+      "status": "done",
+      "deadline": "2026-03-26",
+      "created_at": "2026-03-23T12:09:45.737344+00:00",
+      "completed_at": "2026-03-23T12:30:45.983643+00:00"
+    },
+    {
+      "id": "8fee2db3-6380-4bd7-a788-0c03f998a232",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Prepare demo narrative",
+      "description": "Explain how memory improves team coordination during the pitch.",
+      "assignee": "Aisha",
+      "priority": "medium",
+      "status": "done",
+      "deadline": "2026-03-28",
+      "created_at": "2026-03-23T12:09:47.224649+00:00",
+      "completed_at": "2026-03-23T12:30:44.115636+00:00"
+    },
+    {
+      "id": "84c1b489-7de7-436b-95d0-3ff837fd1ade",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Prepare demo narrative",
+      "description": "Explain how memory improves team coordination during the pitch.",
+      "assignee": "Aisha",
+      "priority": "medium",
+      "status": "todo",
+      "deadline": "2026-03-28",
+      "created_at": "2026-03-23T12:09:47.788733+00:00",
+      "completed_at": null
+    }
+  ],
+  "meetings": [
+    {
+      "id": "87cf7a84-32a0-45e7-a7a3-97bcaf346e97",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Sprint planning kickoff",
+      "scheduled_for": "",
+      "attendees": "",
+      "notes": "The team agreed to focus the hackathon demo on group project coordination. Aisha will handle storytelling, Rohan will wire Hindsight memory, and Meera will ship the dashboard. Main risk is leaving the demo explanation too late.",
+      "summary": "Meeting notes were saved, but Hindsight could not generate a summary yet. Connect your Hindsight instance and try again.",
+      "created_at": "2026-03-23T12:09:53.341295+00:00"
+    },
+    {
+      "id": "23616f85-8583-4315-869e-1e9005b80404",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Sprint planning kickoff",
+      "scheduled_for": "",
+      "attendees": "",
+      "notes": "The team agreed to focus the hackathon demo on group project coordination. Aisha will handle storytelling, Rohan will wire Hindsight memory, and Meera will ship the dashboard. Main risk is leaving the demo explanation too late.",
+      "summary": "Meeting notes were saved, but Hindsight could not generate a summary yet. Connect your Hindsight instance and try again.",
+      "created_at": "2026-03-23T12:09:53.903564+00:00"
+    },
+    {
+      "id": "0c6dc1ae-d834-4424-9cc6-321c59eb7eea",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "connect",
+      "scheduled_for": "2026-03-23T19:26",
+      "attendees": "",
+      "notes": "OST /api/tasks",
+      "summary": "Meeting saved. Hindsight summary is unavailable right now, so this entry is stored for later recall.",
+      "created_at": "2026-03-23T13:56:52.644756+00:00"
+    },
+    {
+      "id": "ff72279a-1810-4d88-84aa-f9303ec5defb",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "connect",
+      "scheduled_for": "2026-03-23T19:26",
+      "attendees": "",
+      "notes": "OST /api/tasks",
+      "summary": "Meeting saved. Hindsight summary is unavailable right now, so this entry is stored for later recall.",
+      "created_at": "2026-03-23T13:56:54.216707+00:00"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "604ca58a-9a8e-46a8-a860-76f4bf59cbae",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Use Hindsight as the shared project memory",
+      "summary": "All meeting notes, tasks, and decisions will be written into Hindsight for recall and reflection.",
+      "owner": "Rohan",
+      "created_at": "2026-03-23T12:09:41.032214+00:00"
+    },
+    {
+      "id": "6dfcbbd5-8c53-4d6c-9b5c-7c53cb433006",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Use Hindsight as the shared project memory",
+      "summary": "All meeting notes, tasks, and decisions will be written into Hindsight for recall and reflection.",
+      "owner": "Rohan",
+      "created_at": "2026-03-23T12:09:41.650423+00:00"
+    },
+    {
+      "id": "93b47b8f-6ece-432a-a25e-e3958b737c36",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Meeting outcome: connect",
+      "summary": "Meeting saved. Hindsight summary is unavailable right now, so this entry is stored for later recall.",
+      "owner": "",
+      "created_at": "2026-03-23T13:56:52.672135+00:00"
+    },
+    {
+      "id": "f0062d01-d248-4fb1-9347-4c81545e13e5",
+      "project_id": "6492ef4d-47b2-4972-871b-8e52f57a7563",
+      "title": "Meeting outcome: connect",
+      "summary": "Meeting saved. Hindsight summary is unavailable right now, so this entry is stored for later recall.",
+      "owner": "",
+      "created_at": "2026-03-23T13:56:54.251611+00:00"
+    }
+  ]
+}

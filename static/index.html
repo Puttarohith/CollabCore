@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CollabCore</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">CC</div>
+        <div>
+          <h1>CollabCore</h1>
+          <p>AI Project Manager</p>
+        </div>
+      </div>
+
+      <nav class="nav" id="main-nav">
+        <button class="nav-link active" data-view="dashboard">Dashboard</button>
+        <button class="nav-link" data-view="tasks">Tasks</button>
+        <button class="nav-link" data-view="meetings">Meetings</button>
+        <button class="nav-link" data-view="assistant">AI Assistant</button>
+      </nav>
+
+      </aside>
+
+    <main class="main-panel">
+      <section class="view active" id="dashboard-view"></section>
+      <section class="view" id="project-view"></section>
+      <section class="view" id="tasks-view"></section>
+      <section class="view" id="meetings-view"></section>
+      <section class="view" id="assistant-view"></section>
+    </main>
+  </div>
+
+  <div class="modal-layer" id="modal-layer"></div>
+
+  <template id="project-modal-template">
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal>X</button>
+      <h2>Create New Project</h2>
+      <form id="project-form" class="modal-form">
+        <input name="name" placeholder="Project name *" required>
+        <textarea name="description" placeholder="Description"></textarea>
+        <input name="goal" placeholder="Project goal">
+        <input name="due_date" type="date" required>
+        <div class="two-col">
+          <select name="status">
+            <option value="planning">planning</option>
+            <option value="active">active</option>
+            <option value="review">review</option>
+            <option value="completed">completed</option>
+          </select>
+          <div class="color-picker">
+            <input type="hidden" name="color" value="#4f6cf7">
+            <button type="button" class="color-swatch is-selected" data-color="#4f6cf7" style="--swatch:#4f6cf7;"></button>
+            <button type="button" class="color-swatch" data-color="#8b5cf6" style="--swatch:#8b5cf6;"></button>
+            <button type="button" class="color-swatch" data-color="#10b981" style="--swatch:#10b981;"></button>
+            <button type="button" class="color-swatch" data-color="#f43f5e" style="--swatch:#f43f5e;"></button>
+            <button type="button" class="color-swatch" data-color="#f59e0b" style="--swatch:#f59e0b;"></button>
+            <button type="button" class="color-swatch" data-color="#06b6d4" style="--swatch:#06b6d4;"></button>
+          </div>
+        </div>
+        <button class="primary-btn wide-btn" type="submit">Create Project</button>
+      </form>
+    </div>
+  </template>
+
+  <template id="member-modal-template">
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal>X</button>
+      <h2>Add Team Member</h2>
+      <form id="member-form" class="modal-form">
+        <input type="hidden" name="project_id">
+        <input name="name" placeholder="Name *" required>
+        <input name="email" placeholder="Email">
+        <input name="role" placeholder="Role (e.g. Frontend Developer)" required>
+        <input name="skills" placeholder="Skills (e.g. React, Python)">
+        <select name="capacity">
+          <option value="full time">full time</option>
+          <option value="part time">part time</option>
+          <option value="contract">contract</option>
+        </select>
+        <button class="primary-btn wide-btn" type="submit">Add Member</button>
+      </form>
+    </div>
+  </template>
+
+  <template id="task-modal-template">
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal>X</button>
+      <h2>Create Task</h2>
+      <form id="task-form" class="modal-form">
+        <input name="title" placeholder="Task title *" required>
+        <textarea name="description" placeholder="Description"></textarea>
+        <select name="project_id" required></select>
+        <input name="assignee" placeholder="Assignee name">
+        <div class="two-col">
+          <select name="priority">
+            <option value="medium">medium</option>
+            <option value="low">low</option>
+            <option value="high">high</option>
+          </select>
+          <select name="status">
+            <option value="todo">todo</option>
+            <option value="in-progress">in-progress</option>
+            <option value="review">review</option>
+            <option value="done">done</option>
+          </select>
+        </div>
+        <input name="deadline" type="date">
+        <button class="primary-btn wide-btn" type="submit">Create Task</button>
+      </form>
+    </div>
+  </template>
+
+  <template id="meeting-modal-template">
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal>X</button>
+      <h2>Log a Meeting</h2>
+      <form id="meeting-form" class="modal-form">
+        <input name="title" placeholder="Meeting title *" required>
+        <select name="project_id" required></select>
+        <input name="scheduled_for" type="datetime-local">
+        <input name="attendees" placeholder="Attendees (comma-separated)">
+        <textarea name="notes" placeholder="Paste meeting notes / transcript here - AI will summarize automatically..." required></textarea>
+        <button class="primary-btn wide-btn" type="submit">Save Meeting</button>
+      </form>
+    </div>
+  </template>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
+
+
+
+
+
